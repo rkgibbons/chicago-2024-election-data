@@ -1,0 +1,7 @@
+raw/
+block_precinct_crosswalk.csv
+chicago_2024_ward_demographics_citytable.csv
+chicago_2024_precinct_merged.csv
+.Rhistory
+.RData
+.Rproj.user/
